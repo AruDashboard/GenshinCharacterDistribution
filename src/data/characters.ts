@@ -24,7 +24,7 @@ export interface CharacterTableData {
 }
 
 const CHARACTERS: CharacterTableData = {
-  version: '7.2',
+  version: '7.3',
   rows: [
     { key: '风', image: 'anemo.png' },
     { key: '岩', image: 'geo.png' },
@@ -274,6 +274,10 @@ const CHARACTERS: CharacterTableData = {
     //  7.2
     { name: '米提亚', rank: 5, element: '雷', weapon: '法器', image: '米提亚.avif' },
     { name: '瓦列里', rank: 4, element: '雷', weapon: '单手剑', image: '瓦列里.avif' },
+
+    //  7.3
+    { name: '安娜丝塔夏', rank: 5, element: '冰', weapon: '弓', image: '安娜丝塔夏.avif' },
+    { name: '达妮卡', rank: 5, element: '雷', weapon: '双手剑', image: '达妮卡.avif' },
   ],
 };
 
